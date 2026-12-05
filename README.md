@@ -38,3 +38,4 @@ El repositorio contiene los archivos del catálogo. GitHub Pages u otro hosting 
 Fotografía del catálogo público del 4 de diciembre de 2026: 57 productos, 7 categorías. No se sincroniza con Tiendanube. Los talles se conservan tal como estaban publicados, incluido XL. `stock: null` indica que no se publicó una cantidad.
 
 No incluye checkout, cobros automáticos, clientes ni pedidos del administrador de Tiendanube.
+

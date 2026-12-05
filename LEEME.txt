@@ -1,0 +1,27 @@
+STARCLOTHING — CATÁLOGO CON IMÁGENES LOCALES
+
+1. Descomprimí TODO el ZIP.
+2. Abrí catalogo.html (o index.html).
+3. Mantené la carpeta assets/ junto al HTML: contiene las imágenes de los
+   productos, logo, packs mayoristas y recursos gráficos.
+
+El catálogo se puede ver sin conexión a Internet. WhatsApp, Instagram y los
+vínculos a la tienda requieren conexión cuando los abrís.
+
+ARCHIVOS
+catalogo.html: CSS, JavaScript y datos incorporados; las imágenes se cargan
+  desde archivos locales en assets/, sin base64 ni descargas desde Tiendanube.
+index.html, styles.css, app.js, productos.js: la versión separada y editable.
+productos.json: datos del catálogo; images[].local, store.logo y las imágenes
+  de los packs apuntan a assets/. Las URLs de origen son solo referencias.
+assets/: archivos de imagen. No renombres ni muevas sus archivos por separado.
+actualizar_catalogo.py: ejecutalo con Python 3 después de editar el JSON o los
+  archivos separados. Conserva las referencias locales de las imágenes.
+assets-manifest.json: relación entre URLs originales y archivos descargados.
+
+Para un hosting estático, subí todos los archivos conservando la estructura.
+No hace falta backend ni servidor para abrir el catálogo en tu computadora.
+Los precios y disponibilidad son los del catálogo exportado; no se sincronizan.
+Las compras se coordinan por WhatsApp y el mensaje lo envía el cliente.
+
+Este paquete incluye los archivos necesarios para el catálogo independiente.
