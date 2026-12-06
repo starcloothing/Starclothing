@@ -4,3 +4,6 @@
 /* Fondo original de Tiendanube; imagen local. */
 body{background-color:#000;background-image:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url("assets/fondo-starclothing.png");background-size:auto,100% auto;background-repeat:repeat,repeat-y;background-position:top center}
 @media(max-width:767px){body{background-size:auto,650px auto}}
+
+/* Sin franjas laterales en las fotos de productos. */
+.card-image{background:transparent;border-radius:0}
